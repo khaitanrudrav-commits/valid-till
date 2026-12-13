@@ -99,12 +99,17 @@ def build(folder):
             continue
         with pdfplumber.open(path) as pdf:
             text = "\n".join(page.extract_text() or "" for page in pdf.pages)
+            scanned = not text.strip()
+            if scanned:  # a picture of a page, so read it with OCR
+                import pytesseract
+                text = "\n".join(
+                    pytesseract.image_to_string(page.to_image(resolution=300).original)
+                    for page in pdf.pages)
         rec = parse_certificate(text)
         if rec and rec["name"]:
             new.append(rec)
-            print(f"ADDED    {path.name}: {rec['name']}")
-        elif not text.strip():
-            print(f"SKIPPED  {path.name}: no readable text (probably a scanned image)")
+            note = " (read by OCR, check against the PDF)" if scanned else ""
+            print(f"ADDED    {path.name}: {rec['name']} | ends {rec['expiry_date']}{note}")
         else:
             print(f"SKIPPED  {path.name}: wording did not match a fire safety certificate")
     if not new:

@@ -1,2 +1,13 @@
-is_fsc,name,address,occupancy,inspection_date,effective_date,validity_years,expiry_date,issue_date,application_id,url,title,comp_no,fsc_status
-True,Kids Clinic India Ltd. Cloudnine Hsopital,"Plot No.1, Club Road, Punjabi Bagh West Delhi- 110026.",Group C Institutional : Sub-Division C-1,2025-12-23,2026-01-23,3,2029-01-22,2026-01-23,52025112400097,/content/certs_pdf/New Folder With Items/52025112400097_firesafetycertificate.pdf,,,valid
+name,address,occupancy,effective_date,validity_years,expiry_date,issue_date,application_id
+Kids Clinic India Ltd. Cloudnine Hsopital,"Plot No.1, Club Road, Punjabi Bagh West Delhi- 110026.",Group C Institutional : Sub-Division C-1,2026-01-23,3.0,2029-01-22,2026-01-23,52025112400097
+MGS Super Speciality Hospital,"35/37, Rohtak Road, West Punjabi Bagh, New Delhi-110026",Group C Institutional : Sub-Division C-1,2026-02-02,3.0,2029-02-01,2026-02-02,52026010300051
+Sir Ganga Ram Hospital Complex,"Rajinder Nagar, New Delhi- 110060",Group C Institutional : Sub-Division C-1,2026-04-01,3.0,2029-03-31,2026-04-01,52026022301177
+building of Fortis Hospital Located,(including Oncology block ) A Block Shalimar Bagh New Delhi.,“ Institutional (Hospital)” Group C_,,3.0,,,
+"building of Maharaja Agrasain Hospital, Located at, Plot No. 1, Sector-1, Dwarka, New Delhi. in a building",,‘ Institutional Building” Group C,,3.0,,,
+Nursing Home located,"Plot No- J-4, Green Park, Extension, New Delhi 110020",“Institutional Building”,,3.0,,,
+Ram Rati Hospital located,"Khasra No-142/68/9, Main Karala Road, Kanjhawla, Delhi-110081",Institutional “Group C”,,,,,
+"M/s Maharaja Agarsain Hospital (A unit of Agarwal Welfare Society), |","D-Block, Ashok Vihar-1, Delhi-110052",,,,,,
+"Nav Konare Hospital, located","J-1, RBI Enclave Outer Ring Road, Paschim Vihar, ‘New Delhi-110041",,,3.0,,,
+M/s Pacific One health Hospital (A unit of Pacific World Foundation) situated,"Plot No.29, Block-62, New Rohtak Road, Karol Bagh, New Delhi-110005",,,,,,
+"Pentagram Hospital Pvt. Ltd., located","F-1, Kh. No. 94/2 & 95 Khajoori Khas Colony, Main Wazirabad Road, Delhi-110094",“Institutional” (Class- C),,3.0,,,
+M/s Virmani Nursing Home located,"Plot No. 8, Block-B, DDA Commercial Complex, Mayur, Vihar Phase-2, Delhi-110091",“Institutional” (Group- ‘C’ ) / Nursing Home (For Ground plus Three Upper floors only),,3.0,,,
