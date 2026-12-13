@@ -45,7 +45,7 @@ Untidy records across multiple sites across the internet? Yes. A user friendly p
 ## Evidence and limits
  
 - Registration records: 1,177, from a published DGHS PDF. Newer lists may exist.
-- Fire certificates: 15, collected by hand
+- Fire certificates: 13, collected by hand
 - Certificate end dates are calculated, using a rule we have not verified
 - Scanned certificates are read with OCR, which can misread text
  
