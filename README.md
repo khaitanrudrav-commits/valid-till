@@ -4,7 +4,7 @@
  
 Search Delhi hospital registration and fire safety certificate records in one place.
  
-**Live site:** https://valid-till-cqvmrpfapgvugqtzypdllk.streamlit.app/ - try searching `Pheonix`
+**Live site:** https://valid-till-cqvmrpfapgvugqtzypdllk.streamlit.app/ - try searching `Kids Clinic India Limited`
  
 > The data is incomplete. It is not proof that a hospital does or does not comply. "Not found in our dataset" does not mean "unregistered" or "unsafe".
  
